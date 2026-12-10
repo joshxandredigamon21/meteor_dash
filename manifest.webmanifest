@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Meteor Dash — Mobile Arcade",
+  "short_name": "Meteor Dash",
+  "description": "Iwasan ang meteors at kolektahin ang stars sa isang mabilis na mobile arcade game.",
+  "lang": "fil",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080d25",
+  "theme_color": "#080d25",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
