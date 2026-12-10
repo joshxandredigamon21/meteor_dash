@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fil">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080d25">
+  <meta name="description" content="Isang mabilis at masayang mobile arcade game. Iwasan ang meteors at kolektahin ang stars!">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Meteor Dash — Mobile Arcade</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark" aria-hidden="true">✦</div>
+      <div class="brand-copy">
+        <p class="eyebrow">GALAXY ARCADE</p>
+        <h1>Meteor <span>Dash</span></h1>
+      </div>
+      <button id="installBtn" class="install-btn" type="button" hidden>＋ Install</button>
+    </header>
+
+    <main>
+      <section class="game-card" aria-label="Meteor Dash game">
+        <div class="hud">
+          <div class="hud-stat">
+            <span class="hud-label">SCORE</span>
+            <strong id="scoreValue">0</strong>
+          </div>
+          <div class="hud-stat best-stat">
+            <span class="hud-label">BEST</span>
+            <strong id="bestValue">0</strong>
+          </div>
+          <div class="hud-stat lives-stat">
+            <span class="hud-label">BUHAY</span>
+            <strong id="livesValue" aria-label="3 lives">♥ ♥ ♥</strong>
+          </div>
+          <button id="pauseBtn" class="pause-btn" type="button" aria-label="I-pause ang laro" title="Pause" disabled>Ⅱ</button>
+        </div>
+
+        <div class="canvas-wrap" id="canvasWrap">
+          <canvas id="gameCanvas" role="img" aria-label="Game field: ilipat ang spaceship para umiwas sa meteors at mangolekta ng stars."></canvas>
+          <div id="overlay" class="overlay">
+            <div class="overlay-card">
+              <div class="overlay-symbol" aria-hidden="true">✦</div>
+              <p id="overlayEyebrow" class="eyebrow">HANDA KA NA BA?</p>
+              <h2 id="overlayTitle">Meteor Dash</h2>
+              <p id="overlayMessage" class="overlay-message">Iwasan ang mga meteor. Kolektahin ang stars para dumami ang puntos mo!</p>
+              <button id="primaryBtn" class="primary-btn" type="button">Simulan ang laro <span aria-hidden="true">→</span></button>
+              <p class="overlay-footnote">3 buhay · 1 spaceship · walang katapusang kalawakan</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="controls" aria-label="Game controls">
+          <button id="leftBtn" class="move-btn" type="button" aria-label="Ilipat pakaliwa">←</button>
+          <div class="control-hint">
+            <strong>ILIPAT ANG SPACESHIP</strong>
+            <span>Tap buttons o swipe sa game</span>
+          </div>
+          <button id="rightBtn" class="move-btn" type="button" aria-label="Ilipat pakanan">→</button>
+        </div>
+      </section>
+
+      <section class="how-to-play" aria-labelledby="howTitle">
+        <div class="section-icon" aria-hidden="true">◎</div>
+        <div>
+          <h2 id="howTitle">Paano laruin</h2>
+          <p><span class="dot dot-coral"></span> Iwasan ang orange meteors. <span class="dot dot-gold"></span> Kunin ang yellow stars para sa bonus points.</p>
+        </div>
+      </section>
+      <p id="installHint" class="install-hint">Tip: puwede mo itong i-host online at idagdag sa Home Screen ng cellphone mo.</p>
+    </main>
+    <footer>Ginawa gamit ang HTML, CSS at JavaScript · <span>Good luck, pilot!</span></footer>
+  </div>
+  <script src="game.js" defer></script>
+</body>
+</html>
